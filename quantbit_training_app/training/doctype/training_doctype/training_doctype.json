@@ -1,0 +1,149 @@
+{
+ "actions": [],
+ "allow_rename": 1,
+ "autoname": "format:{Training}-{####}",
+ "creation": "2026-01-05 16:58:14.008791",
+ "doctype": "DocType",
+ "engine": "InnoDB",
+ "field_order": [
+  "section_break_7qve",
+  "training_name",
+  "age",
+  "phone_no",
+  "email",
+  "password",
+  "column_break_kcsy",
+  "upload_photo",
+  "linkedin_link",
+  "rating",
+  "amended_from",
+  "status",
+  "section_break_wyrl",
+  "institute_name",
+  "branch",
+  "cgpi"
+ ],
+ "fields": [
+  {
+   "fieldname": "section_break_7qve",
+   "fieldtype": "Section Break",
+   "label": "Personal Detail"
+  },
+  {
+   "fieldname": "training_name",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Training Name"
+  },
+  {
+   "fieldname": "email",
+   "fieldtype": "Data",
+   "in_list_view": 1,
+   "label": "Email"
+  },
+  {
+   "fieldname": "age",
+   "fieldtype": "Int",
+   "in_list_view": 1,
+   "label": "Age"
+  },
+  {
+   "fieldname": "linkedin_link",
+   "fieldtype": "Link",
+   "label": "Linkedin Link",
+   "options": "Event"
+  },
+  {
+   "fieldname": "amended_from",
+   "fieldtype": "Link",
+   "label": "Amended From",
+   "no_copy": 1,
+   "options": "Training Doctype",
+   "print_hide": 1,
+   "read_only": 1,
+   "search_index": 1
+  },
+  {
+   "fieldname": "password",
+   "fieldtype": "Password",
+   "label": "Password"
+  },
+  {
+   "fieldname": "upload_photo",
+   "fieldtype": "Image",
+   "label": "Upload Photo"
+  },
+  {
+   "fieldname": "phone_no",
+   "fieldtype": "Phone",
+   "in_list_view": 1,
+   "label": "Phone no."
+  },
+  {
+   "fieldname": "rating",
+   "fieldtype": "Rating",
+   "label": "Rating"
+  },
+  {
+   "fieldname": "column_break_kcsy",
+   "fieldtype": "Column Break"
+  },
+  {
+   "fieldname": "section_break_wyrl",
+   "fieldtype": "Section Break",
+   "label": "Education detail"
+  },
+  {
+   "fieldname": "institute_name",
+   "fieldtype": "Data",
+   "label": "Institute name"
+  },
+  {
+   "fieldname": "branch",
+   "fieldtype": "Data",
+   "label": "Branch"
+  },
+  {
+   "fieldname": "cgpi",
+   "fieldtype": "Int",
+   "label": "CGPI"
+  },
+  {
+   "fieldname": "status",
+   "fieldtype": "Select",
+   "label": "Status",
+   "options": "Pending\nCompleted"
+  }
+ ],
+ "grid_page_length": 50,
+ "index_web_pages_for_search": 1,
+ "is_submittable": 1,
+ "links": [],
+ "modified": "2026-01-06 12:08:34.124467",
+ "modified_by": "Administrator",
+ "module": "Training",
+ "name": "Training Doctype",
+ "naming_rule": "Expression",
+ "owner": "Administrator",
+ "permissions": [
+  {
+   "create": 1,
+   "delete": 1,
+   "email": 1,
+   "export": 1,
+   "print": 1,
+   "read": 1,
+   "report": 1,
+   "role": "System Manager",
+   "share": 1,
+   "submit": 1,
+   "write": 1
+  }
+ ],
+ "row_format": "Dynamic",
+ "rows_threshold_for_grid_search": 20,
+ "sort_field": "modified",
+ "sort_order": "DESC",
+ "states": [],
+ "track_seen": 1
+}
